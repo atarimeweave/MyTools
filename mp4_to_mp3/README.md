@@ -92,4 +92,4 @@ python convert_music.py
 
 このソフトウェアはMIT Licenseの下で公開しています。
 
-詳細は [LICENSE](LICENSE) を参照してください。
+詳細は [LICENSE](../LICENSE) を参照してください。
